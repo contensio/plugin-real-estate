@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-real-estate",
+    "label": "Real Estate",
+    "description": "Property listings for sale or rent. Bedrooms, bathrooms, area, price, gallery, location map, amenities, and a contact-agent form on every listing.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\RealEstate\\RealEstateServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\RealEstate\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "tools",
+        "label": "Real Estate",
+        "icon": "bi-house",
+        "route": "contensio-real-estate.index",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}

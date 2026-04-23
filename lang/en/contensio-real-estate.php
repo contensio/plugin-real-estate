@@ -1,0 +1,217 @@
+<?php
+
+return [
+
+    'plugin_name'        => 'Real Estate',
+    'plugin_description' => 'Property listings for sale or rent.',
+
+    'listing_type' => [
+        'sale' => 'For sale',
+        'rent' => 'For rent',
+        'any'  => 'Any',
+    ],
+
+    'property_type' => [
+        'house'      => 'House',
+        'apartment'  => 'Apartment',
+        'land'       => 'Land',
+        'office'     => 'Office',
+        'commercial' => 'Commercial',
+        'other'      => 'Other',
+        'any'        => 'Any type',
+    ],
+
+    'status' => [
+        'draft'    => 'Draft',
+        'active'   => 'Active',
+        'sold'     => 'Sold',
+        'rented'   => 'Rented',
+        'inactive' => 'Inactive',
+    ],
+
+    'period' => [
+        'month' => 'month',
+        'week'  => 'week',
+        'day'   => 'day',
+        'total' => 'total',
+    ],
+
+    'area_unit' => [
+        'sqm'  => 'sqm',
+        'sqft' => 'sqft',
+    ],
+
+    'amenities' => [
+        'parking'           => 'Parking',
+        'garage'            => 'Garage',
+        'pool'              => 'Pool',
+        'garden'            => 'Garden',
+        'balcony'           => 'Balcony',
+        'terrace'           => 'Terrace',
+        'elevator'          => 'Elevator',
+        'air_conditioning'  => 'Air conditioning',
+        'heating'           => 'Heating',
+        'furnished'         => 'Furnished',
+        'pet_friendly'      => 'Pet friendly',
+        'fireplace'         => 'Fireplace',
+        'security'          => 'Security',
+        'gym'               => 'Gym',
+        'laundry'           => 'Laundry',
+        'dishwasher'        => 'Dishwasher',
+        'storage'           => 'Storage',
+        'wheelchair_access' => 'Wheelchair access',
+    ],
+
+    'admin' => [
+        'title'        => 'Real Estate listings',
+        'subtitle'     => 'Properties for sale or rent.',
+        'new_listing'  => 'New listing',
+        'search'       => 'Search listings...',
+        'empty'        => 'No listings yet',
+        'empty_hint'   => 'Add your first property to start attracting buyers and renters.',
+        'col_listing'  => 'Listing',
+        'col_price'    => 'Price',
+        'col_location' => 'Location',
+        'col_status'   => 'Status',
+        'col_views'    => 'Views',
+        'col_actions'  => 'Actions',
+    ],
+
+    'form' => [
+        'basics_section'    => 'Basics',
+        'pricing_section'   => 'Pricing',
+        'details_section'   => 'Property details',
+        'location_section'  => 'Location',
+        'amenities_section' => 'Amenities',
+        'images_section'    => 'Image gallery',
+        'agent_section'     => 'Agent contact',
+        'status_section'    => 'Status',
+
+        'title'         => 'Title',
+        'description'   => 'Description',
+        'listing_type'  => 'Listing type',
+        'property_type' => 'Property type',
+
+        'price'         => 'Price',
+        'currency'      => 'Currency',
+        'price_period'  => 'Price period',
+        'price_period_hint' => 'For rentals: billing period. For sales: total.',
+
+        'bedrooms'     => 'Bedrooms',
+        'bathrooms'    => 'Bathrooms',
+        'area'         => 'Area',
+        'area_unit'    => 'Area unit',
+        'year_built'   => 'Year built',
+
+        'address'      => 'Address',
+        'city'         => 'City',
+        'region'       => 'Region / State',
+        'country'      => 'Country',
+        'postal_code'  => 'Postal code',
+        'latitude'     => 'Latitude',
+        'longitude'    => 'Longitude',
+        'coords_hint'  => 'Optional - adds a map to the public listing.',
+
+        'agent_name'   => 'Agent name',
+        'agent_email'  => 'Agent email',
+        'agent_phone'  => 'Agent phone',
+        'agent_hint'   => 'Inquiries from visitors are emailed to the agent.',
+
+        'status'       => 'Status',
+        'is_featured'  => 'Featured listing',
+
+        'image_url'     => 'Image URL',
+        'image_caption' => 'Caption (optional)',
+        'add_image_row' => 'Add another image',
+        'no_images'     => 'No images yet. Paste image URLs below to build the gallery.',
+        'existing'      => 'Existing images',
+        'delete_image'  => 'Delete',
+
+        'save_draft'   => 'Save draft',
+        'save'         => 'Save listing',
+        'back'         => 'Back to listings',
+        'delete'       => 'Delete listing',
+    ],
+
+    'settings' => [
+        'title'             => 'Real Estate settings',
+        'subtitle'          => 'Defaults for listings and the public browse page.',
+        'page_section'      => 'Public browse page',
+        'defaults_section'  => 'Defaults for new listings',
+        'email_section'     => 'Email',
+        'map_section'       => 'Map',
+        'page_title'        => 'Page title',
+        'page_intro'        => 'Intro text',
+        'default_currency'  => 'Default currency',
+        'default_area_unit' => 'Default area unit',
+        'per_page'          => 'Listings per page',
+        'admin_email'       => 'Catch-all admin email',
+        'admin_email_hint'  => 'Copied on every inquiry in addition to the listing agent.',
+        'from_name'         => 'From name',
+        'from_email'        => 'From email',
+        'show_map'          => 'Show map on single listings',
+        'show_map_hint'     => 'Only shown when the listing has coordinates. Uses OpenStreetMap via Leaflet, no API key required.',
+        'save'              => 'Save settings',
+    ],
+
+    'public' => [
+        'filters'          => 'Filters',
+        'any_type'         => 'Any type',
+        'any_listing_type' => 'Sale or rent',
+        'any_city'         => 'Any city',
+        'any_bedrooms'     => 'Any',
+        'min_price'        => 'Min price',
+        'max_price'        => 'Max price',
+        'search'           => 'Search',
+        'apply'            => 'Apply',
+        'reset'            => 'Reset',
+        'results'          => ':count results',
+        'no_results'       => 'No listings match your filters.',
+        'bedrooms_plus'    => ':count+ bedrooms',
+        'beds'             => 'beds',
+        'baths'            => 'baths',
+        'back_to_list'     => 'Back to listings',
+
+        'details'          => 'Property details',
+        'location'         => 'Location',
+        'amenities'        => 'Amenities',
+        'contact_agent'    => 'Contact the agent',
+        'your_name'        => 'Your name',
+        'your_email'       => 'Your email',
+        'your_phone'       => 'Your phone (optional)',
+        'your_message'     => 'Your message',
+        'default_message'  => 'Hi, I am interested in this property. Please get in touch.',
+        'send_inquiry'     => 'Send inquiry',
+        'related'          => 'Similar properties',
+        'views'            => ':count views',
+    ],
+
+    'mail' => [
+        'subject'   => 'New inquiry about: :title',
+        'intro'     => 'A visitor just sent an inquiry about one of your listings.',
+        'listing'   => 'Listing',
+        'from_name' => 'From',
+        'email'     => 'Email',
+        'phone'     => 'Phone',
+        'message'   => 'Message',
+        'view_btn'  => 'View listing',
+    ],
+
+    'flash' => [
+        'created'        => 'Listing created.',
+        'updated'        => 'Listing updated.',
+        'deleted'        => 'Listing deleted.',
+        'image_deleted'  => 'Image deleted.',
+        'inquiry_sent'   => 'Your inquiry has been sent. The agent will be in touch shortly.',
+        'settings_saved' => 'Settings saved.',
+    ],
+
+    'card' => [
+        'tagline' => 'Sale and rental property listings with gallery and map.',
+    ],
+
+    'confirm' => [
+        'delete_listing' => 'Delete this listing? This cannot be undone.',
+        'delete_image'   => 'Delete this image?',
+    ],
+];
